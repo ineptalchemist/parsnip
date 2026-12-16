@@ -16,6 +16,6 @@
     "sweep": "node bench/threshold.ts"
   },
   "devDependencies": {
-    "@opencode/plugin": "2.0.22"
+    "@opencode/plugin": "2.5.1"
   }
 }
